@@ -1,37 +1,12 @@
-# Contoh Caption Sosial Media
+# Caption Portofolio
 
-## LinkedIn
-Saya sedang membangun portofolio digital untuk mendokumentasikan beberapa project aplikasi web dan infrastruktur server yang pernah saya kerjakan.
+Saya sedang merapikan portofolio digital yang berisi project aplikasi web dan infrastruktur server yang pernah saya bangun.
 
-Beberapa project yang saya tampilkan:
-- Sistem Pendukung Keputusan Penerimaan Beasiswa
-- Sistem Keuangan Bengkel Knalpot Mobil
-- Aplikasi Booking Laboratorium Sekolah
-- Dokumentasi server dan jaringan sekolah
+Project yang saya tampilkan:
+- SISMTD Poin Siswa
+- Sistem Manajemen PKL Terpadu
+- Web Katalog & Profil Bisnis Alpino Jakarta
+- Aplikasi Manajemen Sarpras MTD
+- Implementasi server sekolah berbasis Proxmox, Docker, monitoring, dan reverse proxy
 
-Setiap project saya lengkapi dengan studi kasus, fitur utama, teknologi, screenshot, demo client, demo admin, dan repository GitHub. Tujuannya agar proses pengembangan lebih transparan dan bisa menjadi bahan evaluasi untuk peningkatan skill berikutnya.
-
-Tech stack: Laravel, React, PHP Native, MySQL, Linux Server, Nginx, Proxmox, Mikrotik.
-
-## Instagram
-Portofolio digital saya sudah mulai dirapikan 🚀
-
-Isi portofolio:
-✅ Aplikasi web
-✅ Dashboard admin
-✅ Halaman client
-✅ Grafik laporan
-✅ Dokumentasi server
-✅ Topologi jaringan
-
-Semua project dibuat agar bisa dilihat secara online melalui demo dan GitHub.
-
-## TikTok/Reels Script
-Opening:
-“Ini cara saya merapikan project aplikasi dan server menjadi portofolio digital.”
-
-Isi:
-“Saya tidak hanya menampilkan screenshot, tapi juga membuat demo client, demo admin, repository GitHub, fitur utama, teknologi yang digunakan, dan dokumentasi server.”
-
-Closing:
-“Dengan cara ini, orang lain bisa melihat kemampuan saya bukan hanya dari kata-kata, tapi dari project yang benar-benar bisa dicoba.”
+Portofolio ini saya susun agar setiap project dapat dilihat dengan lebih jelas, mulai dari tujuan aplikasi, fitur utama, teknologi yang digunakan, sampai dokumentasi teknis yang aman dipublikasikan.

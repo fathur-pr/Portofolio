@@ -1,21 +1,35 @@
 # Portfolio M Fathur
 
-Template portofolio statis untuk menampilkan aplikasi web, dashboard admin, halaman client, dan dokumentasi server.
+Website portofolio untuk menampilkan aplikasi web dan studi kasus infrastruktur server.
 
-## Isi Folder
-- `index.html` — halaman utama portofolio.
-- `assets/style.css` — desain tampilan.
-- `assets/main.js` — menu mobile, tahun otomatis, animasi scroll.
-- `data/project-checklist.md` — daftar data yang perlu dilengkapi sebelum publish.
-- `data/social-caption.md` — contoh caption LinkedIn/Instagram/TikTok.
-- `deployment.md` — panduan upload ke GitHub Pages, Vercel, Netlify, dan Cloudflare Pages.
+## Project yang Ditampilkan
 
-## Cara Edit Cepat
-1. Buka `index.html`.
-2. Ganti nama, deskripsi, email, GitHub, LinkedIn.
-3. Pada setiap project, ganti link `href="#"` menjadi link demo dan repo asli.
-4. Ganti akun demo admin dengan akun dummy.
-5. Upload folder ini ke GitHub.
+1. SISMTD Poin Siswa
+2. Sistem Manajemen PKL Terpadu
+3. Web Katalog & Profil Bisnis Alpino Jakarta
+4. Aplikasi Manajemen Sarpras MTD
+5. Implementasi Server Sekolah Berbasis Proxmox
+
+## Cara Update Link Project
+
+Buka `index.html`, cari bagian `project-links`, lalu ganti tanda `#` dengan link demo atau repository GitHub.
+
+Contoh:
+
+```html
+<a href="https://domain-demo.com">Demo Client</a>
+<a href="https://domain-admin.com">Demo Admin</a>
+<a href="https://github.com/fathur-pr/nama-repo">GitHub</a>
+```
 
 ## Catatan Keamanan
-Jangan upload `.env`, database asli, password server, konfigurasi IP publik, backup sekolah, atau data siswa asli. Gunakan data dummy untuk semua demo.
+
+Jangan menampilkan:
+- IP Public asli
+- Password
+- File `.env`
+- Backup database
+- Data siswa asli
+- Konfigurasi router/server yang sensitif
+
+Gunakan data dummy untuk semua demo publik.

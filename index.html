@@ -4,25 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>M Fathur — Portfolio Web Developer & IT Infrastructure</title>
-  <meta name="description" content="Portofolio M Fathur: aplikasi web, sistem sekolah, sistem keuangan, dan infrastruktur server/jaringan." />
+  <meta name="description" content="Portofolio M Fathur: aplikasi web sekolah, sistem PKL, poin siswa, katalog bengkel, sarpras, dan server Proxmox." />
   <meta name="theme-color" content="#0f172a" />
-
-  <meta property="og:title" content="M Fathur — Portfolio Web Developer & IT Infrastructure" />
-  <meta property="og:description" content="Kumpulan project aplikasi dan server yang pernah dibangun: admin panel, client page, dashboard, laporan, dan dokumentasi infrastruktur." />
-  <meta property="og:type" content="website" />
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
   <header class="site-header" id="top">
     <nav class="nav container">
-      <a class="brand" href="#top">
-        <span class="brand-mark">MF</span>
-        <span class="brand-text">M Fathur</span>
-      </a>
+      <a class="brand" href="#top"><span class="brand-mark">MF</span><span>M Fathur</span></a>
       <button class="nav-toggle" aria-label="Buka menu" data-nav-toggle>☰</button>
       <div class="nav-links" data-nav-links>
         <a href="#project">Project</a>
@@ -37,36 +29,34 @@
     <section class="hero section">
       <div class="container hero-grid">
         <div class="hero-copy reveal">
-          <p class="eyebrow">Web Developer • IT Teacher • Infrastructure Enthusiast</p>
-          <h1>Membangun aplikasi web dan infrastruktur server yang rapi, aman, dan mudah digunakan.</h1>
+          <p class="eyebrow">Web Developer • IT Teacher • Server & Network Builder</p>
+          <h1>Membangun aplikasi web, dashboard admin, dan infrastruktur server untuk kebutuhan sekolah serta bisnis.</h1>
           <p class="hero-desc">
-            Saya mengembangkan aplikasi berbasis web untuk kebutuhan sekolah dan bisnis, mulai dari halaman client,
-            dashboard admin, laporan, grafik, sampai dokumentasi server dan jaringan.
+            Saya berfokus pada pengembangan sistem informasi berbasis web, mulai dari aplikasi kedisiplinan siswa,
+            manajemen PKL, katalog bisnis, inventaris sarpras, hingga implementasi server Proxmox, Docker, monitoring,
+            dan publikasi layanan melalui IP Public.
           </p>
           <div class="hero-actions">
             <a class="btn primary" href="#project">Lihat Project</a>
-            <a class="btn ghost" href="#kontak">Hubungi Saya</a>
+            <a class="btn ghost" href="#server">Lihat Server Build</a>
           </div>
           <div class="hero-tags">
-            <span>Laravel</span><span>React</span><span>PHP Native</span><span>MySQL</span><span>Linux Server</span><span>Mikrotik</span>
+            <span>Laravel</span><span>Livewire</span><span>PHP Native</span><span>MySQL</span><span>Tailwind CSS</span>
+            <span>Proxmox</span><span>Docker</span><span>Mikrotik</span>
           </div>
         </div>
-
         <div class="hero-card reveal">
           <div class="window">
             <div class="window-top"><i></i><i></i><i></i></div>
             <div class="window-body">
-              <div class="code-line w80"></div>
-              <div class="code-line w55"></div>
+              <div class="code-line w80"></div><div class="code-line w55"></div>
               <div class="metric-row">
-                <div><strong>6+</strong><span>Project</span></div>
-                <div><strong>3</strong><span>Role Demo</span></div>
-                <div><strong>24/7</strong><span>Docs Online</span></div>
+                <div><strong>4</strong><span>Aplikasi Utama</span></div>
+                <div><strong>1</strong><span>Server Build</span></div>
+                <div><strong>Full</strong><span>Admin & Client</span></div>
               </div>
-              <div class="dashboard-mini">
-                <span></span><span></span><span></span><span></span>
-              </div>
-              <p class="mini-caption">Portfolio siap dipakai untuk GitHub Pages, Vercel, Netlify, atau Cloudflare Pages.</p>
+              <div class="dashboard-mini"><span></span><span></span><span></span><span></span></div>
+              <p class="mini-caption">Portofolio ini menampilkan project aplikasi, fitur unggulan, teknologi, demo, dokumentasi, dan studi kasus infrastruktur.</p>
             </div>
           </div>
         </div>
@@ -75,9 +65,9 @@
 
     <section class="section stats">
       <div class="container stat-grid reveal">
-        <article><strong>Admin Panel</strong><span>CRUD, login, laporan, dashboard, dan manajemen data.</span></article>
-        <article><strong>Client Page</strong><span>Tampilan publik untuk user, form input, validasi, dan hasil proses.</span></article>
-        <article><strong>Server Build</strong><span>Topologi jaringan, VM, web server, file server, monitoring, dan dokumentasi.</span></article>
+        <article><strong>Full-Stack Web App</strong><span>Membangun aplikasi dari backend, database, dashboard admin, hingga tampilan pengguna.</span></article>
+        <article><strong>School Information System</strong><span>Fokus pada digitalisasi kebutuhan sekolah seperti poin siswa, PKL, sarpras, dan administrasi.</span></article>
+        <article><strong>Server & Network</strong><span>Implementasi Proxmox, Docker, Nginx Proxy Manager, monitoring, cloud storage, dan IP Public.</span></article>
       </div>
     </section>
 
@@ -86,82 +76,81 @@
         <div class="section-heading reveal">
           <p class="eyebrow">Featured Project</p>
           <h2>Aplikasi yang pernah saya bangun</h2>
-          <p>Setiap project ditampilkan dengan ringkasan masalah, solusi, teknologi, demo client, demo admin, dan dokumentasi repo.</p>
+          <p>Setiap project dibuat untuk menyelesaikan kebutuhan nyata, mulai dari pengelolaan data sekolah, otomasi administrasi, inventaris, sampai katalog bisnis digital.</p>
         </div>
 
         <div class="project-grid reveal">
           <article class="project-card">
-            <div class="project-cover cover-blue">
-              <span>SPK Beasiswa</span>
-            </div>
+            <div class="project-cover cover-blue"><span>SISMTD Poin Siswa</span></div>
             <div class="project-content">
-              <p class="project-type">Laravel • React • MySQL • Decision Tree</p>
-              <h3>Sistem Pendukung Keputusan Penerimaan Beasiswa</h3>
-              <p>
-                Aplikasi untuk membantu proses penilaian beasiswa berdasarkan prestasi, nilai rapor, dan kehadiran.
-                Sistem menyediakan halaman user untuk pengecekan dan halaman admin untuk pengelolaan data siswa.
-              </p>
+              <p class="project-type">Laravel • Livewire • Tailwind CSS • MySQL/MariaDB</p>
+              <h3>SISMTD Poin Siswa — Sistem Informasi Kedisiplinan & Prestasi Siswa</h3>
+              <p>Aplikasi kedisiplinan dan prestasi siswa untuk membantu sekolah memantau rekam jejak siswa secara transparan dan real-time. Sistem ini mendukung kebutuhan BK, wali kelas, siswa, dan wali murid dalam melihat akumulasi poin, riwayat kejadian, serta komunikasi langsung ke admin yang berwenang.</p>
               <ul>
-                <li>Dashboard admin modern</li>
-                <li>Pengelolaan siswa, kriteria, prestasi, dan hasil keputusan</li>
-                <li>Fitur cetak bukti fisik penerima beasiswa</li>
+                <li>Dashboard analitik real-time untuk total siswa, poin prestasi, poin pelanggaran, dan rata-rata poin sekolah.</li>
+                <li>Live search dan smart filtering berdasarkan nama, NIS, kelas, serta kategori pelanggaran atau prestasi.</li>
+                <li>Modal riwayat interaktif berisi detail kejadian, waktu, keterangan, nilai poin, dan kalkulasi skor akhir.</li>
+                <li>Integrasi WhatsApp berbasis role untuk mengarahkan pesan ke Admin BK sesuai jenjang kelas.</li>
+                <li>Background polling setiap 5 detik agar data yang tampil tetap sinkron dan terbaru.</li>
               </ul>
-              <div class="project-links">
-                <a href="#" aria-label="Ganti dengan link demo client">Demo Client</a>
-                <a href="#" aria-label="Ganti dengan link demo admin">Demo Admin</a>
-                <a href="#" aria-label="Ganti dengan link repo GitHub">GitHub</a>
-              </div>
-              <p class="demo-note">Akun demo admin: admin@example.com / demo12345</p>
+              <div class="project-links"><a href="#">Demo Client</a><a href="#">Demo Admin</a><a href="#">GitHub</a></div>
+              <p class="demo-note">Status demo: gunakan akun dan data dummy agar data sekolah tetap aman.</p>
             </div>
           </article>
 
           <article class="project-card">
-            <div class="project-cover cover-green">
-              <span>Bengkel Knalpot</span>
-            </div>
+            <div class="project-cover cover-purple"><span>Manajemen PKL</span></div>
             <div class="project-content">
-              <p class="project-type">PHP Native • MySQL • Chart Dashboard</p>
-              <h3>Sistem Keuangan Bengkel Knalpot Mobil</h3>
-              <p>
-                Aplikasi pencatatan pemasukan dan pengeluaran bengkel dengan filter laporan harian, mingguan,
-                bulanan, tahunan, grafik pendapatan, dan riwayat transaksi.
-              </p>
+              <p class="project-type">Laravel • Tailwind CSS • JavaScript • MySQL • PHPWord • Laravel Excel</p>
+              <h3>Sistem Manajemen PKL Terpadu — SMK Al-Muhtadin</h3>
+              <p>Aplikasi manajemen Praktek Kerja Lapangan untuk mendigitalisasi proses pendaftaran kelompok, validasi jurusan, persetujuan admin, notifikasi WhatsApp, sampai pembuatan dokumen administrasi resmi secara otomatis.</p>
               <ul>
-                <li>Pencatatan pemasukan berdasarkan tipe mobil dan jenis pemasangan</li>
-                <li>Pengeluaran multi kategori</li>
-                <li>Laporan dan grafik performa usaha</li>
+                <li>Multi-role berbasis jurusan sehingga Kaprodi TJKT dan MPLB hanya mengelola data sesuai kewenangan.</li>
+                <li>Formulir publik untuk pendaftaran kelompok PKL secara mandiri oleh siswa.</li>
+                <li>Notifikasi WhatsApp otomatis untuk pengajuan baru, persetujuan, penolakan, dan alasan keputusan.</li>
+                <li>Live search instan tanpa reload untuk mencari instansi dan nama siswa di dalam kelompok.</li>
+                <li>Frozen navigation dan sticky layout agar admin tetap mudah membaca data dalam jumlah besar.</li>
+                <li>Cetak surat resmi otomatis berdasarkan template jurusan dengan nomor surat, tanggal Indonesia, tabel siswa, tanda tangan, dan stempel digital.</li>
+                <li>Manajemen anggota kelompok dinamis, termasuk tambah, pindah, keluarkan siswa, dan auto-cleanup data kosong.</li>
+                <li>Import dan export data siswa massal menggunakan Excel.</li>
               </ul>
-              <div class="project-links">
-                <a href="#">Demo Admin</a>
-                <a href="#">Laporan</a>
-                <a href="#">GitHub</a>
-              </div>
-              <p class="demo-note">Gunakan database dummy agar data asli bisnis tetap aman.</p>
+              <div class="project-links"><a href="#">Demo Siswa</a><a href="#">Demo Admin</a><a href="#">GitHub</a></div>
+              <p class="demo-note">Status demo: data siswa pada demo wajib memakai data contoh, bukan data asli sekolah.</p>
             </div>
           </article>
 
           <article class="project-card">
-            <div class="project-cover cover-purple">
-              <span>Booking LAB</span>
-            </div>
+            <div class="project-cover cover-green"><span>Alpino Jakarta</span></div>
             <div class="project-content">
-              <p class="project-type">Laravel • Breeze • SQLite/MySQL</p>
-              <h3>Aplikasi Booking Laboratorium Sekolah</h3>
-              <p>
-                Sistem booking LAB untuk guru tanpa login, dilengkapi halaman detail lab, informasi PIC,
-                galeri foto, jadwal booking, dan panel admin untuk validasi data.
-              </p>
+              <p class="project-type">Laravel • MySQL • Admin Dashboard • SEO Basic</p>
+              <h3>Web Katalog & Profil Bisnis Bengkel Knalpot Mobil — Alpino Jakarta</h3>
+              <p>Website profil bisnis dan katalog produk digital untuk bengkel Alpino Jakarta. Aplikasi ini membantu admin mengelola etalase produk secara mandiri dan memudahkan calon pelanggan menemukan produk berdasarkan kebutuhan kendaraan.</p>
               <ul>
-                <li>Halaman publik untuk 6 LAB</li>
-                <li>Validasi jadwal agar tidak bentrok</li>
-                <li>Manajemen booking oleh admin</li>
+                <li>Dashboard admin untuk menambah, mengelola, dan melihat rincian katalog produk.</li>
+                <li>Kategori dinamis untuk membedakan produk mesin bensin dan diesel.</li>
+                <li>Multiple image gallery agar satu produk dapat menampilkan beberapa foto detail.</li>
+                <li>Optimasi SEO dasar dengan sitemap.xml agar katalog lebih mudah diindeks mesin pencari.</li>
               </ul>
-              <div class="project-links">
-                <a href="#">Demo Client</a>
-                <a href="#">Demo Admin</a>
-                <a href="#">GitHub</a>
-              </div>
-              <p class="demo-note">Sediakan data contoh agar pengunjung bisa mencoba tanpa merusak data asli.</p>
+              <div class="project-links"><a href="#">Demo Website</a><a href="#">Demo Admin</a><a href="#">GitHub</a></div>
+              <p class="demo-note">Project bisnis: tampilkan produk contoh atau data katalog yang aman dipublikasikan.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-cover cover-orange"><span>Sarpras MTD</span></div>
+            <div class="project-content">
+              <p class="project-type">PHP Native • MySQL • Bootstrap 5 • PDF Report</p>
+              <h3>Aplikasi Manajemen Sarpras — Sarpras MTD</h3>
+              <p>Sistem inventaris berbasis web untuk membantu sekolah mengelola aset sarana dan prasarana, memantau status barang, mengatur peminjaman, serta menghasilkan laporan fisik secara otomatis.</p>
+              <ul>
+                <li>Dashboard statistik real-time untuk ketersediaan barang dan aktivitas peminjaman.</li>
+                <li>Modul transaksi peminjaman untuk mencatat peminjam, barang, tanggal, dan status pengembalian.</li>
+                <li>Generator laporan PDF dengan kop surat resmi dan ruang tanda tangan persetujuan.</li>
+                <li>Manajemen multi-user antara administrator sebagai pengelola aset dan user sebagai peminjam.</li>
+                <li>Session handling berkelanjutan agar pengguna tidak otomatis keluar saat aktif memproses data.</li>
+              </ul>
+              <div class="project-links"><a href="#">Demo User</a><a href="#">Demo Admin</a><a href="#">GitHub</a></div>
+              <p class="demo-note">Status demo: gunakan akun role admin dan user dummy untuk kebutuhan portofolio.</p>
             </div>
           </article>
         </div>
@@ -169,30 +158,50 @@
     </section>
 
     <section class="section server-section" id="server">
-      <div class="container server-grid">
+      <div class="container">
         <div class="section-heading reveal">
           <p class="eyebrow">Infrastructure Portfolio</p>
-          <h2>Dokumentasi server dan jaringan</h2>
-          <p>
-            Untuk project server, yang ditampilkan bukan akses server asli, tetapi studi kasus, diagram, dokumentasi,
-            konfigurasi yang sudah disensor, dan hasil pengujian.
-          </p>
+          <h2>Implementasi Server Sekolah Berbasis Proxmox</h2>
+          <p>Selain aplikasi web, saya juga membangun infrastruktur server sekolah menggunakan hypervisor bare-metal Proxmox agar layanan internal dan publik dapat dikelola secara fleksibel, terisolasi, dan mudah dikembangkan.</p>
         </div>
 
-        <div class="server-card reveal">
-          <h3>Server & Jaringan SMK</h3>
-          <p>
-            Perancangan distribusi internet, segmentasi jaringan, server internal, file sharing, web server,
-            akses CCTV, dan dokumentasi topologi dari ruang server ke beberapa laboratorium.
-          </p>
-          <div class="tech-list">
-            <span>Mikrotik</span><span>VLAN</span><span>Proxmox</span><span>Ubuntu Server</span><span>Nginx</span><span>Samba</span><span>Nextcloud</span>
-          </div>
-          <div class="timeline">
-            <div><b>01</b><span>Analisis kebutuhan jaringan dan server</span></div>
-            <div><b>02</b><span>Desain topologi dan pembagian akses</span></div>
-            <div><b>03</b><span>Instalasi server, web service, file sharing, dan monitoring</span></div>
-            <div><b>04</b><span>Testing, dokumentasi, dan backup konfigurasi</span></div>
+        <div class="server-layout reveal">
+          <article class="server-card">
+            <h3>Topologi & Perangkat Utama</h3>
+            <p>Rak server sekolah berisi NVR CCTV, dua router Mikrotik RB1100AHx4, PC server utama, dan jalur distribusi ke switch manageable serta Access Point Ruijie. Router utama digunakan untuk membagi jaringan wireless sekolah, PC server, CCTV, dan jalur distribusi ke access point.</p>
+            <div class="tech-list"><span>Proxmox VE</span><span>Mikrotik RB1100AHx4</span><span>Ruijie AP</span><span>Switch Manageable</span><span>NVR CCTV</span></div>
+          </article>
+
+          <article class="server-card">
+            <h3>Manajemen IP Public & Akses Luar</h3>
+            <p>Infrastruktur menggunakan koneksi ISP Dedicated dengan alokasi beberapa IP Public. IP tersebut dimanfaatkan untuk kebutuhan router, CCTV, dan server. Akses ke server dari luar jaringan dikendalikan melalui port forwarding pada router dan diarahkan ke layanan yang berjalan di dalam virtual machine.</p>
+            <p class="security-note">Catatan keamanan: detail IP Public asli, port sensitif, kredensial, dan konfigurasi firewall tidak ditampilkan pada portofolio publik.</p>
+          </article>
+
+          <article class="server-card">
+            <h3>Virtualisasi Server</h3>
+            <p>Proxmox dipilih karena mendukung banyak virtual machine dalam satu server fisik, memiliki isolasi layanan yang baik, dan memudahkan pengelolaan resource. Pada server ini dibuat dua VM utama: satu VM untuk Docker dan satu VM untuk Zabbix Monitoring.</p>
+            <div class="timeline"><div><b>VM 1</b><span>Docker host untuk menjalankan service aplikasi dan tool pendukung.</span></div><div><b>VM 2</b><span>Zabbix untuk monitoring performa server dan jaringan.</span></div></div>
+          </article>
+
+          <article class="server-card">
+            <h3>Docker Services</h3>
+            <p>Pada VM Docker, beberapa service digunakan untuk mendukung operasional sekolah dan pengembangan aplikasi, seperti Portainer, Nginx Proxy Manager, Gitea, Uptime Kuma, dan Nextcloud.</p>
+            <div class="service-grid">
+              <div><strong>Portainer</strong><span>Manajemen container Docker melalui dashboard web.</span></div>
+              <div><strong>Nginx Proxy Manager</strong><span>Reverse proxy untuk mengarahkan beberapa domain ke satu IP Public.</span></div>
+              <div><strong>Gitea</strong><span>Repository internal untuk penyimpanan source code sekolah.</span></div>
+              <div><strong>Uptime Kuma</strong><span>Monitoring uptime aplikasi dan layanan.</span></div>
+              <div><strong>Nextcloud</strong><span>Cloud storage sekolah untuk penyimpanan file penting.</span></div>
+              <div><strong>Zabbix</strong><span>Monitoring server, service, dan perangkat jaringan.</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="diagram reveal">
+          <h3>Alur Infrastruktur</h3>
+          <div class="diagram-flow">
+            <span>ISP Dedicated</span><i>→</i><span>Mikrotik Router Utama</span><i>→</i><span>Proxmox Server</span><i>→</i><span>Docker VM</span><i>→</i><span>NPM / Gitea / Kuma / Nextcloud</span>
           </div>
         </div>
       </div>
@@ -205,10 +214,10 @@
           <h2>Cara saya mengerjakan project</h2>
         </div>
         <div class="process-grid reveal">
-          <article><span>1</span><h3>Analisis Masalah</h3><p>Memahami kebutuhan user, role pengguna, alur data, dan batasan sistem.</p></article>
-          <article><span>2</span><h3>Desain Sistem</h3><p>Membuat rancangan database, UI, fitur utama, dan struktur aplikasi.</p></article>
-          <article><span>3</span><h3>Development</h3><p>Membangun fitur, validasi input, autentikasi, dashboard, laporan, dan API bila dibutuhkan.</p></article>
-          <article><span>4</span><h3>Deploy & Dokumentasi</h3><p>Deploy demo online, membuat README, akun demo, screenshot, dan catatan pengembangan.</p></article>
+          <article><span>1</span><h3>Analisis Kebutuhan</h3><p>Memetakan masalah, role pengguna, data yang dikelola, dan alur kerja sistem.</p></article>
+          <article><span>2</span><h3>Desain Sistem</h3><p>Menyusun struktur database, tampilan, fitur utama, hak akses, dan alur validasi.</p></article>
+          <article><span>3</span><h3>Development</h3><p>Membangun backend, frontend, dashboard admin, laporan, integrasi WhatsApp, dan otomasi dokumen.</p></article>
+          <article><span>4</span><h3>Deploy & Dokumentasi</h3><p>Menyiapkan demo online, README, screenshot, akun demo, dan dokumentasi teknis yang aman dipublikasikan.</p></article>
         </div>
       </div>
     </section>
@@ -218,24 +227,18 @@
         <div>
           <p class="eyebrow">Contact</p>
           <h2>Tertarik melihat project lebih detail?</h2>
-          <p>Silakan hubungi saya untuk diskusi aplikasi web, sistem sekolah, dashboard admin, atau infrastruktur server.</p>
+          <p>Silakan hubungi saya untuk diskusi aplikasi web, sistem sekolah, dashboard admin, dokumentasi server, atau pengembangan infrastruktur jaringan.</p>
         </div>
         <div class="contact-actions">
           <a class="btn primary" href="mailto:muhamadfathurohman2@gmail.com">Email Saya</a>
-          <a class="btn ghost" href="https://github.com/muhamadfathurohman2" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn ghost" href="https://github.com/fathur-pr" target="_blank" rel="noreferrer">GitHub</a>
           <a class="btn ghost" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <p>© <span id="year"></span> M Fathur. Built for portfolio showcase.</p>
-      <a href="#top">Kembali ke atas ↑</a>
-    </div>
-  </footer>
-
+  <footer class="footer"><div class="container footer-inner"><p>© <span id="year"></span> M Fathur. Portfolio Web Developer & IT Infrastructure.</p><a href="#top">Kembali ke atas ↑</a></div></footer>
   <script src="assets/main.js"></script>
 </body>
 </html>
