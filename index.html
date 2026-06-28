@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>M Fathur — Portfolio Web Developer & IT Infrastructure</title>
+  <meta name="description" content="Portofolio M Fathur: aplikasi web, sistem sekolah, sistem keuangan, dan infrastruktur server/jaringan." />
+  <meta name="theme-color" content="#0f172a" />
+
+  <meta property="og:title" content="M Fathur — Portfolio Web Developer & IT Infrastructure" />
+  <meta property="og:description" content="Kumpulan project aplikasi dan server yang pernah dibangun: admin panel, client page, dashboard, laporan, dan dokumentasi infrastruktur." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#top">
+        <span class="brand-mark">MF</span>
+        <span class="brand-text">M Fathur</span>
+      </a>
+      <button class="nav-toggle" aria-label="Buka menu" data-nav-toggle>☰</button>
+      <div class="nav-links" data-nav-links>
+        <a href="#project">Project</a>
+        <a href="#server">Server</a>
+        <a href="#alur">Alur Kerja</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Web Developer • IT Teacher • Infrastructure Enthusiast</p>
+          <h1>Membangun aplikasi web dan infrastruktur server yang rapi, aman, dan mudah digunakan.</h1>
+          <p class="hero-desc">
+            Saya mengembangkan aplikasi berbasis web untuk kebutuhan sekolah dan bisnis, mulai dari halaman client,
+            dashboard admin, laporan, grafik, sampai dokumentasi server dan jaringan.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#project">Lihat Project</a>
+            <a class="btn ghost" href="#kontak">Hubungi Saya</a>
+          </div>
+          <div class="hero-tags">
+            <span>Laravel</span><span>React</span><span>PHP Native</span><span>MySQL</span><span>Linux Server</span><span>Mikrotik</span>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="window">
+            <div class="window-top"><i></i><i></i><i></i></div>
+            <div class="window-body">
+              <div class="code-line w80"></div>
+              <div class="code-line w55"></div>
+              <div class="metric-row">
+                <div><strong>6+</strong><span>Project</span></div>
+                <div><strong>3</strong><span>Role Demo</span></div>
+                <div><strong>24/7</strong><span>Docs Online</span></div>
+              </div>
+              <div class="dashboard-mini">
+                <span></span><span></span><span></span><span></span>
+              </div>
+              <p class="mini-caption">Portfolio siap dipakai untuk GitHub Pages, Vercel, Netlify, atau Cloudflare Pages.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section stats">
+      <div class="container stat-grid reveal">
+        <article><strong>Admin Panel</strong><span>CRUD, login, laporan, dashboard, dan manajemen data.</span></article>
+        <article><strong>Client Page</strong><span>Tampilan publik untuk user, form input, validasi, dan hasil proses.</span></article>
+        <article><strong>Server Build</strong><span>Topologi jaringan, VM, web server, file server, monitoring, dan dokumentasi.</span></article>
+      </div>
+    </section>
+
+    <section class="section" id="project">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Project</p>
+          <h2>Aplikasi yang pernah saya bangun</h2>
+          <p>Setiap project ditampilkan dengan ringkasan masalah, solusi, teknologi, demo client, demo admin, dan dokumentasi repo.</p>
+        </div>
+
+        <div class="project-grid reveal">
+          <article class="project-card">
+            <div class="project-cover cover-blue">
+              <span>SPK Beasiswa</span>
+            </div>
+            <div class="project-content">
+              <p class="project-type">Laravel • React • MySQL • Decision Tree</p>
+              <h3>Sistem Pendukung Keputusan Penerimaan Beasiswa</h3>
+              <p>
+                Aplikasi untuk membantu proses penilaian beasiswa berdasarkan prestasi, nilai rapor, dan kehadiran.
+                Sistem menyediakan halaman user untuk pengecekan dan halaman admin untuk pengelolaan data siswa.
+              </p>
+              <ul>
+                <li>Dashboard admin modern</li>
+                <li>Pengelolaan siswa, kriteria, prestasi, dan hasil keputusan</li>
+                <li>Fitur cetak bukti fisik penerima beasiswa</li>
+              </ul>
+              <div class="project-links">
+                <a href="#" aria-label="Ganti dengan link demo client">Demo Client</a>
+                <a href="#" aria-label="Ganti dengan link demo admin">Demo Admin</a>
+                <a href="#" aria-label="Ganti dengan link repo GitHub">GitHub</a>
+              </div>
+              <p class="demo-note">Akun demo admin: admin@example.com / demo12345</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-cover cover-green">
+              <span>Bengkel Knalpot</span>
+            </div>
+            <div class="project-content">
+              <p class="project-type">PHP Native • MySQL • Chart Dashboard</p>
+              <h3>Sistem Keuangan Bengkel Knalpot Mobil</h3>
+              <p>
+                Aplikasi pencatatan pemasukan dan pengeluaran bengkel dengan filter laporan harian, mingguan,
+                bulanan, tahunan, grafik pendapatan, dan riwayat transaksi.
+              </p>
+              <ul>
+                <li>Pencatatan pemasukan berdasarkan tipe mobil dan jenis pemasangan</li>
+                <li>Pengeluaran multi kategori</li>
+                <li>Laporan dan grafik performa usaha</li>
+              </ul>
+              <div class="project-links">
+                <a href="#">Demo Admin</a>
+                <a href="#">Laporan</a>
+                <a href="#">GitHub</a>
+              </div>
+              <p class="demo-note">Gunakan database dummy agar data asli bisnis tetap aman.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-cover cover-purple">
+              <span>Booking LAB</span>
+            </div>
+            <div class="project-content">
+              <p class="project-type">Laravel • Breeze • SQLite/MySQL</p>
+              <h3>Aplikasi Booking Laboratorium Sekolah</h3>
+              <p>
+                Sistem booking LAB untuk guru tanpa login, dilengkapi halaman detail lab, informasi PIC,
+                galeri foto, jadwal booking, dan panel admin untuk validasi data.
+              </p>
+              <ul>
+                <li>Halaman publik untuk 6 LAB</li>
+                <li>Validasi jadwal agar tidak bentrok</li>
+                <li>Manajemen booking oleh admin</li>
+              </ul>
+              <div class="project-links">
+                <a href="#">Demo Client</a>
+                <a href="#">Demo Admin</a>
+                <a href="#">GitHub</a>
+              </div>
+              <p class="demo-note">Sediakan data contoh agar pengunjung bisa mencoba tanpa merusak data asli.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section server-section" id="server">
+      <div class="container server-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Infrastructure Portfolio</p>
+          <h2>Dokumentasi server dan jaringan</h2>
+          <p>
+            Untuk project server, yang ditampilkan bukan akses server asli, tetapi studi kasus, diagram, dokumentasi,
+            konfigurasi yang sudah disensor, dan hasil pengujian.
+          </p>
+        </div>
+
+        <div class="server-card reveal">
+          <h3>Server & Jaringan SMK</h3>
+          <p>
+            Perancangan distribusi internet, segmentasi jaringan, server internal, file sharing, web server,
+            akses CCTV, dan dokumentasi topologi dari ruang server ke beberapa laboratorium.
+          </p>
+          <div class="tech-list">
+            <span>Mikrotik</span><span>VLAN</span><span>Proxmox</span><span>Ubuntu Server</span><span>Nginx</span><span>Samba</span><span>Nextcloud</span>
+          </div>
+          <div class="timeline">
+            <div><b>01</b><span>Analisis kebutuhan jaringan dan server</span></div>
+            <div><b>02</b><span>Desain topologi dan pembagian akses</span></div>
+            <div><b>03</b><span>Instalasi server, web service, file sharing, dan monitoring</span></div>
+            <div><b>04</b><span>Testing, dokumentasi, dan backup konfigurasi</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process" id="alur">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Workflow</p>
+          <h2>Cara saya mengerjakan project</h2>
+        </div>
+        <div class="process-grid reveal">
+          <article><span>1</span><h3>Analisis Masalah</h3><p>Memahami kebutuhan user, role pengguna, alur data, dan batasan sistem.</p></article>
+          <article><span>2</span><h3>Desain Sistem</h3><p>Membuat rancangan database, UI, fitur utama, dan struktur aplikasi.</p></article>
+          <article><span>3</span><h3>Development</h3><p>Membangun fitur, validasi input, autentikasi, dashboard, laporan, dan API bila dibutuhkan.</p></article>
+          <article><span>4</span><h3>Deploy & Dokumentasi</h3><p>Deploy demo online, membuat README, akun demo, screenshot, dan catatan pengembangan.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="kontak">
+      <div class="container contact-box reveal">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Tertarik melihat project lebih detail?</h2>
+          <p>Silakan hubungi saya untuk diskusi aplikasi web, sistem sekolah, dashboard admin, atau infrastruktur server.</p>
+        </div>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:muhamadfathurohman2@gmail.com">Email Saya</a>
+          <a class="btn ghost" href="https://github.com/muhamadfathurohman2" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn ghost" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> M Fathur. Built for portfolio showcase.</p>
+      <a href="#top">Kembali ke atas ↑</a>
+    </div>
+  </footer>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
